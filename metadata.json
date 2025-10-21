@@ -1,0 +1,8 @@
+{
+  "name": "Copy of SkillSwap AI",
+  "description": "A modern web application for bartering skills. It uses AI to recommend the best matches for skill exchange, helping users connect with others to learn and teach.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
